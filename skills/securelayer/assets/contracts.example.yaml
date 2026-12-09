@@ -1,0 +1,44 @@
+# Example SecureLayer Security Contracts
+#
+# Place human-approved contracts in: security/contracts.yaml
+# Place pending AI-proposed contracts in: security/contracts.proposed.yaml
+# Never auto-approve proposed contracts; human review is required.
+
+version: 1
+
+
+contracts:
+  - id: AUTH-001
+    status: approved # proposed | approved
+    title: Order reads must respect tenant and ownership boundaries
+    target:
+      method: GET
+      path: /api/orders/:id
+      resource: order
+    cases:
+      - actor: authenticated_owner
+        expected: allow
+      - actor: anonymous_user
+        expected: deny
+      - actor: other_tenant_user
+        expected: deny
+    severity: high
+    verification:
+      state: not_run # pass | fail | not_run | blocked | not_applicable
+      test_refs: []
+
+  - id: AUTH-002
+    status: proposed
+    title: Health check endpoint is intentionally public
+    target:
+      method: GET
+      path: /health
+      resource: system_health
+    cases:
+      - actor: anonymous_user
+        expected: allow
+    severity: info
+    verification:
+      state: not_run
+      test_refs: []
+
