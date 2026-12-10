@@ -1,1 +1,4 @@
 internal-docs/
+securelayer-smoke-test/
+node_modules/
+dist/
