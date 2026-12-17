@@ -1,0 +1,81 @@
+# Approved Baseline Security Contracts for examples/express-demo
+
+version: 1
+
+contracts:
+  - id: AUTH-001
+    status: approved
+    title: Order reads must require authentication, resource ownership, and tenant isolation
+    target:
+      method: GET
+      path: /api/orders/:id
+      resource: order
+    cases:
+      - actor: authenticated_owner
+        expected: allow
+      - actor: anonymous_user
+        expected: deny
+      - actor: same_tenant_non_owner
+        expected: deny
+      - actor: other_tenant_user
+        expected: deny
+    severity: high
+    verification:
+      state: not_run
+      test_refs:
+        - tests/security.test.ts
+
+  - id: AUTH-002
+    status: approved
+    title: Admin summary requires admin role and must return only caller's own tenant aggregate count
+    target:
+      method: GET
+      path: /api/admin/summary
+      resource: admin_summary
+    cases:
+      - actor: same_tenant_admin
+        expected: allow
+      - actor: member_user
+        expected: deny
+      - actor: anonymous_user
+        expected: deny
+    severity: high
+    verification:
+      state: not_run
+      test_refs:
+        - tests/security.test.ts
+
+  - id: AUTH-003
+    status: approved
+    title: Health check endpoint is intentionally public
+    target:
+      method: GET
+      path: /health
+      resource: system_health
+    cases:
+      - actor: anonymous_user
+        expected: allow
+    severity: info
+    verification:
+      state: not_run
+      test_refs:
+        - tests/security.test.ts
+
+  - id: AUTH-004
+    status: approved
+    title: Order creation must bind tenantId and ownerId from verified identity and reject mass assignment
+    target:
+      method: POST
+      path: /api/orders
+      resource: order
+    cases:
+      - actor: authenticated_member
+        expected: allow
+      - actor: anonymous_user
+        expected: deny
+    severity: high
+    verification:
+      state: not_run
+      test_refs:
+        - tests/security.test.ts
+

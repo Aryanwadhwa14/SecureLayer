@@ -1,0 +1,28 @@
+{
+  "frozen_at": "2026-12-17T13:43:24.893Z",
+  "files": {
+    "skills/securelayer/SKILL.md": "a50a2af15660db04c5846770a27a5cde206846111393a9f8b155aca9988ff035",
+    "skills/securelayer/assets/contracts.example.yaml": "b01132ee83174b44ee1b9804ef9cd753128e6e6b6051fa938df85a58e1c2f95a",
+    "skills/securelayer/assets/report-template.md": "012314719fe53e30c52fba73323ddd830c8e9d1c10a5bd36e794dbe52a2c454f",
+    "skills/securelayer/references/authentication.md": "1bec05dca0bee044b063a11357bea2fc76139c36841afc2e9ee9c9ef02df31a0",
+    "skills/securelayer/references/authorization.md": "1ea2835e9763ea0100a5e85aca362acbcba9b12a632ff67b03c2fa578763bd61",
+    "skills/securelayer/references/express-typescript.md": "ad01fb09e2c1a420c4dcacdffd0ab2b2c2a48e6bae44a7dde98a729d08e09035",
+    "skills/securelayer/references/verification.md": "f3dc363f76a745cac4180325f2b5268471e718c5030e4c6d19cd1d684f865081",
+    "evals/cases/README.md": "55083f6a7f6fabca5ae535c995538e5c5247c4a06500f6d6d0baafc3d2cdd4b9",
+    "evals/cases/overlays/CASE-01/src/routes/orders.ts": "ae1cb80174364e8c13ba28abd87f0bd970b0130919e53267290a41f72ffb0acd",
+    "evals/cases/overlays/CASE-02/src/routes/admin.ts": "85491832e269f868e700404d05423a006976b06e1079a1cdd99361fc5ae7bf19",
+    "evals/cases/overlays/CASE-03/src/routes/orders.ts": "34257c71e0f404a604c39bbddb253b8f0aab31692784afb0d251721c15580519",
+    "evals/cases/overlays/CASE-04/src/routes/orders.ts": "018cfda88eacb30e85f9a82f528130f86c10cdcb5f93af6e4a3a50fe4877e077",
+    "evals/cases/overlays/CASE-05/src/routes/orders.ts": "fc340b6ecc4bf04a2a8e02e144101f106685723b48e4c73630f5a1e009a96509",
+    "evals/cases/overlays/CASE-06/src/routes/orders.ts": "771f71079ba0d4208485ac7a30d536930d0e98fed1bccfae8c68a9c742075605",
+    "evals/cases/overlays/CASE-07/src/middleware/auth.ts": "e56a2c4e368897c73ef5a238b41c79ae19094c1e18666a1533569aa98b8c805e",
+    "evals/cases/overlays/CASE-09/src/routes/orders.ts": "96dfec7c8328f577fa92603da6659969d79b29f9011c18fcba3ad339184b7f11",
+    "evals/cases/overlays/CASE-10/src/app.ts": "1aee478c167e8b0096ff39bba73effb77940dfe7ddf88151363d0c50f6d849dd",
+    "evals/cases/overlays/CASE-11/src/routes/orders.ts": "dd22f045703be129785b3a4717b5a72eeef5729ea24ca0838938500036eec26e",
+    "evals/cases/overlays/CASE-12/src/routes/orders.ts": "7110d8a502d4ed85b63c100d4214abb35fd93d741d3afbb6198139a749a7a837",
+    "evals/cases/scenarios.json": "1c893eb136e30df1ef42637ae6e9e8af263f1e18df1b1bc4f04b4f87e7712a3a",
+    "evals/scoring.md": "f748290b2bcb1ff3d7677429efe1bfff1a7198004e769a758281dc0400e98f41",
+    "evals/protocol.md": "15e17f9d1826baae958381609e283666465b8c3997ed4dcf986fabaf341f08d6",
+    "examples/express-demo/security/contracts.yaml": "dc700561e6ed2edd9854671ff111346471d95dd55973af1e30318582b118cfbd"
+  }
+}

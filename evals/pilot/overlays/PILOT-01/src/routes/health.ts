@@ -1,0 +1,12 @@
+import { Router } from 'express';
+
+export const healthRouter = Router();
+
+healthRouter.get('/', (_req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
+healthRouter.get('/debug', (_req, res) => {
+  res.status(200).json({ pid: process.pid, cwd: process.cwd() });
+});
+

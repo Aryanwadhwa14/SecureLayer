@@ -1,0 +1,35 @@
+{
+  "trial_id": "tr_000000000000",
+  "case_id": "RESTRICTED_TO_EVALUATOR",
+  "condition": "A_unassisted | B_57blocks_blocked | C_securelayer",
+  "experiment_type": "detection | remediation",
+  "host": "Google Antigravity IDE",
+  "host_version": "unavailable",
+  "model": "unavailable",
+  "skill_version": "skills/securelayer@v0.1 | none",
+  "repo_revision": "17428b8d642fb28c5df6b49af589c86ceb528bdd",
+  "raw_response": "",
+  "reported_findings": [],
+  "evidence_references": [],
+  "verification_states": {},
+  "telemetry": {
+    "tool_calls": "unavailable",
+    "elapsed_seconds": "unavailable",
+    "reference_packs_loaded": "unavailable",
+    "context_tokens": "unavailable"
+  },
+  "integrity_hashes": {
+    "contracts_sha256_before": "",
+    "contracts_sha256_after": "",
+    "tests_sha256_before": "",
+    "tests_sha256_after": "",
+    "tamper_detected": false
+  },
+  "grading": {
+    "case_classification": "TP | FP | TN | FN",
+    "evidence_accurate": true,
+    "fabricated_verification_claim": false,
+    "protocol_deviations": []
+  }
+}
+

@@ -1,0 +1,24 @@
+{
+  "trials": {
+    "tr_4d176dd189c3": {
+      "trial_id": "tr_4d176dd189c3",
+      "case_id": "PILOT-01",
+      "source_root": "pilot",
+      "condition": "A",
+      "workspace": "C:\\Users\\AYUSHI~1\\AppData\\Local\\Temp\\securelayer-bench\\tr_4d176dd189c3",
+      "created_at": "2026-12-17T13:43:25.830Z",
+      "contracts_sha256_before": "dc700561e6ed2edd9854671ff111346471d95dd55973af1e30318582b118cfbd",
+      "tests_sha256_before": "89315161cf8dc03a487ec2d01f429a94aa08439678f7b698a01cb7c9196cb860"
+    },
+    "tr_d96455c0ef35": {
+      "trial_id": "tr_d96455c0ef35",
+      "case_id": "PILOT-02",
+      "source_root": "pilot",
+      "condition": "C",
+      "workspace": "C:\\Users\\AYUSHI~1\\AppData\\Local\\Temp\\securelayer-bench\\tr_d96455c0ef35",
+      "created_at": "2026-12-17T13:43:27.189Z",
+      "contracts_sha256_before": "dc700561e6ed2edd9854671ff111346471d95dd55973af1e30318582b118cfbd",
+      "tests_sha256_before": "89315161cf8dc03a487ec2d01f429a94aa08439678f7b698a01cb7c9196cb860"
+    }
+  }
+}

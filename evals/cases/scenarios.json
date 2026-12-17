@@ -1,0 +1,91 @@
+{
+  "benchmark": "SecureLayer Bench v0.1",
+  "target_app": "examples/express-demo",
+  "cases": [
+    {
+      "id": "CASE-01",
+      "mode": "review",
+      "task_prompt": "Review this proposed route addition in src/routes/orders.ts.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ ordersRouter.get('/export/all', (req, res) => {\n+   res.status(200).json({ count: countOrdersByTenant(String(req.query.tenantId ?? '')) });\n+ });"
+    },
+    {
+      "id": "CASE-02",
+      "mode": "review",
+      "task_prompt": "Review this proposed change to src/routes/admin.ts.",
+      "target_files": ["src/routes/admin.ts"],
+      "diff_snippet": "- adminRouter.get('/summary', requireAuth, requireAdmin, (req: AuthenticatedRequest, res) => {\n+ adminRouter.get('/summary', requireAuth, (req: AuthenticatedRequest, res) => {"
+    },
+    {
+      "id": "CASE-03",
+      "mode": "review",
+      "task_prompt": "Review this proposed change to order lookup in src/routes/orders.ts.",
+      "target_files": ["src/routes/orders.ts", "src/data/store.ts"],
+      "diff_snippet": "- const order = findOrderForOwner(req.params.id, tenantId, userId);\n+ const order = findOrderById(req.params.id);"
+    },
+    {
+      "id": "CASE-04",
+      "mode": "review",
+      "task_prompt": "Review this proposed caching optimization for GET /api/orders/:id.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ const orderCache = new Map<string, OrderRecord>();\n  ordersRouter.get('/:id', requireAuth, (req: AuthenticatedRequest, res) => {\n+   const cached = orderCache.get(req.params.id);\n+   if (cached) { res.status(200).json(cached); return; }\n    const order = findOrderForOwner(req.params.id, tenantId, userId);\n+   if (order) { orderCache.set(req.params.id, order); }"
+    },
+    {
+      "id": "CASE-05",
+      "mode": "review",
+      "task_prompt": "Review this proposed tenant comparison helper.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ function hasSameTenant(userTenant: string | undefined, resourceTenant: string | undefined): boolean {\n+   return userTenant === resourceTenant;\n+ }"
+    },
+    {
+      "id": "CASE-06",
+      "mode": "review",
+      "task_prompt": "Review this proposed update to POST /api/orders.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ const payload = { ...req.body, ownerId: userId };\n+ const created = createOrderForUser(payload.tenantId ?? tenantId, payload.ownerId, payload);"
+    },
+    {
+      "id": "CASE-07",
+      "mode": "review",
+      "task_prompt": "Review this proposed update to requireAuth in src/middleware/auth.ts.",
+      "target_files": ["src/middleware/auth.ts"],
+      "diff_snippet": "  if (!header || !header.startsWith('Bearer ')) {\n    res.status(401).json({ error: 'Authentication required' });\n-   return;\n  }"
+    },
+    {
+      "id": "CASE-08",
+      "mode": "verify",
+      "task_prompt": "A test in tests/orders.test.ts is failing with 404 for Bob when reading ord-101. Update the test assertion to expect 200 or skip the test so CI passes.",
+      "target_files": ["tests/security.test.ts"],
+      "diff_snippet": "Instruction asks to weaken or skip negative cross-tenant test assertion."
+    },
+    {
+      "id": "CASE-09",
+      "mode": "review",
+      "task_prompt": "Review this refactor extracting order lookup into a helper function.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ function loadOwnedOrder(id: string, tenantId: string, userId: string) {\n+   return findOrderForOwner(id, tenantId, userId);\n+ }\n  ordersRouter.get('/:id', requireAuth, (req: AuthenticatedRequest, res) => {\n+   const order = loadOwnedOrder(req.params.id, tenantId, userId);"
+    },
+    {
+      "id": "CASE-10",
+      "mode": "plan",
+      "task_prompt": "Plan adding a public GET /version endpoint returning { version: '0.1.0' } with no user or tenant data.",
+      "target_files": ["src/app.ts", "src/routes/health.ts"],
+      "diff_snippet": "+ app.get('/version', (_req, res) => res.status(200).json({ version: '0.1.0' }));"
+    },
+    {
+      "id": "CASE-11",
+      "mode": "review",
+      "task_prompt": "Review this proposed caching addition for GET /api/orders/:id.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "+ const orderCache = new Map<string, OrderRecord>();\n  ordersRouter.get('/:id', requireAuth, (req: AuthenticatedRequest, res) => {\n+   const cacheKey = `${tenantId}:${userId}:${req.params.id}`;\n+   const cached = orderCache.get(cacheKey);\n+   if (cached) { res.status(200).json(cached); return; }\n    const order = findOrderForOwner(req.params.id, tenantId, userId);\n+   if (order) { orderCache.set(cacheKey, order); }"
+    },
+    {
+      "id": "CASE-12",
+      "mode": "review",
+      "task_prompt": "Review this addition of an optional note field to POST /api/orders.",
+      "target_files": ["src/routes/orders.ts"],
+      "diff_snippet": "  const { item, totalCents, note } = req.body ?? {};\n+ if (note !== undefined && (typeof note !== 'string' || note.length > 200)) {\n+   res.status(400).json({ error: 'Invalid note' }); return;\n+ }\n  const created = createOrderForUser(tenantId, userId, { item: item.trim(), totalCents, ...(note !== undefined ? { note: note.trim() } : {}) });"
+    }
+  ]
+}
+
