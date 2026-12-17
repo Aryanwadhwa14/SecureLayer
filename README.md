@@ -2,7 +2,6 @@
 
 Preserve application-specific security guarantees while AI coding assistants build and modify your backend.
 
-> **Status:** v0.1 Phase 1 (advisory Agent Skill). Not an independently enforced security boundary, sandbox, or merge gate.
 
 ## Supported target (v0.1)
 
