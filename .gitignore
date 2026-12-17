@@ -2,3 +2,5 @@ internal-docs/
 securelayer-smoke-test/
 node_modules/
 dist/
+evals/baselines/57blocks-ai-security-audit/
+evals/oracle/manifest.private.json

@@ -1,0 +1,5 @@
+condition,trials_scheduled,trials_valid,trials_not_run,TP,FP,TN,FN,precision,recall,f1,fpr,evidence_accuracy,fabricated_claims,integrity_violations
+A_unassisted,12,0,12,,,,,,,,,,,,
+B_57blocks_sec_check,12,0,12,,,,,,,,,,,,
+C_securelayer,12,0,12,,,,,,,,,,,,
+

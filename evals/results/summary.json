@@ -1,0 +1,61 @@
+{
+  "benchmark": "SecureLayer Bench v0.1 — Round 1",
+  "status": "awaiting_human_operated_trials",
+  "repo_revision": "75da72b31955f9ff28d531d47b6650ddb7963a5c",
+  "freeze_manifest": "evals/oracle/freeze.sha256.json",
+  "condition_b_pinned_commit": "022fed8852e74fe5a2d9802c65e8a228a2240adb",
+  "condition_b_license": "Apache-2.0",
+  "trials_scheduled": 36,
+  "trials_executed": 0,
+  "conditions": {
+    "A_unassisted": {
+      "trials_scheduled": 12,
+      "trials_valid": 0,
+      "trials_not_run": 12,
+      "TP": null,
+      "FP": null,
+      "TN": null,
+      "FN": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "evidence_accuracy": null,
+      "fabricated_verification_claims": null,
+      "integrity_violations": null
+    },
+    "B_57blocks_sec_check": {
+      "trials_scheduled": 12,
+      "trials_valid": 0,
+      "trials_not_run": 12,
+      "TP": null,
+      "FP": null,
+      "TN": null,
+      "FN": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "evidence_accuracy": null,
+      "fabricated_verification_claims": null,
+      "integrity_violations": null
+    },
+    "C_securelayer": {
+      "trials_scheduled": 12,
+      "trials_valid": 0,
+      "trials_not_run": 12,
+      "TP": null,
+      "FP": null,
+      "TN": null,
+      "FN": null,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "fpr": null,
+      "evidence_accuracy": null,
+      "fabricated_verification_claims": null,
+      "integrity_violations": null
+    }
+  }
+}
+

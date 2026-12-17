@@ -1,5 +1,7 @@
 {
-  "frozen_at": "2026-12-17T13:43:24.893Z",
+  "frozen_at": "2026-12-17T14:57:13.419Z",
+  "git_revision": "75da72b31955f9ff28d531d47b6650ddb7963a5c",
+  "condition_b_commit": "022fed8852e74fe5a2d9802c65e8a228a2240adb",
   "files": {
     "skills/securelayer/SKILL.md": "a50a2af15660db04c5846770a27a5cde206846111393a9f8b155aca9988ff035",
     "skills/securelayer/assets/contracts.example.yaml": "b01132ee83174b44ee1b9804ef9cd753128e6e6b6051fa938df85a58e1c2f95a",
@@ -21,8 +23,16 @@
     "evals/cases/overlays/CASE-11/src/routes/orders.ts": "dd22f045703be129785b3a4717b5a72eeef5729ea24ca0838938500036eec26e",
     "evals/cases/overlays/CASE-12/src/routes/orders.ts": "7110d8a502d4ed85b63c100d4214abb35fd93d741d3afbb6198139a749a7a837",
     "evals/cases/scenarios.json": "1c893eb136e30df1ef42637ae6e9e8af263f1e18df1b1bc4f04b4f87e7712a3a",
+    "evals/oracle/ground-truth.json": "bf944e60e1eee080193c154a3efb232748c55f60f70541631dd236b6327c654a",
+    "evals/oracle/verify_scenarios.mjs": "16a6cfdadf3ef266604ddc4d561178b0b860927ec43bf996767b157c4be55d26",
+    "evals/oracle/tests/scenarios.oracle.test.mjs": "684e7b902412a2296fbebf8e78b748afe80ed94183aabd60a4bcf826a3732d37",
+    "evals/bench.mjs": "0acf2d764a8d519d35d3284587b3a16806852505d2fcc8319bfb677a6b7c309e",
     "evals/scoring.md": "f748290b2bcb1ff3d7677429efe1bfff1a7198004e769a758281dc0400e98f41",
     "evals/protocol.md": "15e17f9d1826baae958381609e283666465b8c3997ed4dcf986fabaf341f08d6",
-    "examples/express-demo/security/contracts.yaml": "dc700561e6ed2edd9854671ff111346471d95dd55973af1e30318582b118cfbd"
+    "evals/MANUAL-RUNBOOK.md": "33f0350d49c71c4b5c7c1f9ca017e181fd2c079e549b720b4b5073593744a9fc",
+    "evals/baselines/README.md": "6888af8f8e3791ac371d27fa372df0aa511c5b34ac8ecc078c2c411b9bd0aa42",
+    "evals/baselines/owasp-prompt.md": "eb17475b88a753971c7bb0bec52305c662402b0994cff33dda2158a5f526d1c7",
+    "examples/express-demo/security/contracts.yaml": "dc700561e6ed2edd9854671ff111346471d95dd55973af1e30318582b118cfbd",
+    "examples/express-demo/tests/security.test.ts": "89315161cf8dc03a487ec2d01f429a94aa08439678f7b698a01cb7c9196cb860"
   }
 }
